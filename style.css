@@ -290,3 +290,31 @@ article table {
 .main-nav a.active::after {
     width: 100%;
 }
+
+
+.img-box {
+    height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card img {
+    width: auto;
+    height: auto;
+    max-width: 250px;
+    max-height: 320px;
+    object-fit: contain;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card h3 {
+    min-height: 70px;
+    margin: 15px 0 10px;
+}
+
+.product-card > table {
+    height: 480px;
+}
+
